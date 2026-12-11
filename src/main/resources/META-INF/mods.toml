@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="attrcompat"
+version="1.0.0"
+displayName="Attribute Compat Fix"
+description='''
+Prevents "IllegalArgumentException: Can't find attribute <mod>:<name>" crashes.
+1) Registers chosen mods' attributes on every living entity type.
+2) Safety net: returns the attribute's default value instead of crashing when an entity lacks an attribute.
+'''
+
+[[dependencies.attrcompat]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.attrcompat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+# Optional: load after SCG Extra so its attributes are already registered.
+[[dependencies.attrcompat]]
+modId="scgextra"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

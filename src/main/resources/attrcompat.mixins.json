@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.example.attrcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "attrcompat.refmap.json",
+  "mixins": [ "AttributeSupplierMixin" ],
+  "injectors": { "defaultRequire": 1 }
+}
